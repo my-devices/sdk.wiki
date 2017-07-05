@@ -16,7 +16,7 @@ Download and install the following software packages:
 
 # Build OpenSSL Static Libraries
 
-Launch a _VS2015 x86 Native Tools Command Prompt_ or _VS2017 x86 Native Tools Command Prompt_ and _cd_ into the _openssl-1.0.2l_ directory. Then run the following commands:
+Launch a _x86 Native Tools Command Prompt_ for Visual Studio 2015/2017 and _cd_ into the _openssl-1.0.2l_ directory. Then run the following commands:
 
 ## Configure OpenSSL
 
