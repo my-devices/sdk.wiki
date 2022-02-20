@@ -1,1 +1,1 @@
-Welcome to the my-devices.net SDK Wiki!
+Welcome to the macchina.io REMOTE SDK Wiki!
